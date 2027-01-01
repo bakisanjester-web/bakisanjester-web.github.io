@@ -30,3 +30,12 @@ The original artwork and portrait are bundled locally, so the image galleries do
 
 ## Image preview controls
 Click any work in the Figma or graphic design galleries to open the preview. Use the on-screen buttons or left and right arrow keys to navigate; press Escape to close.
+
+
+## Creative VA update
+
+The portfolio presents creative VA services, three case studies, a video preview dialog, a self-initiated 30-day content calendar, and a printable public skills profile. It does not assert unverified employment history, testimonials, metrics, or availability. Replace the skills profile with a complete approved CV when one is available, and keep sample work clearly identified as such.
+
+- `profile.html`: public skills profile with a print / save-as-PDF action.
+- `creative-va-content-plan.csv`: 12 concept posts across a sample 30-day calendar.
+- `favicon.svg`: scalable JB monogram.
